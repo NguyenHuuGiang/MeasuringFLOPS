@@ -13,7 +13,7 @@ with torch.no_grad():
     for _ in range(50):
         _ = model(dummy)
 
-    # Đo 1000 lần
+    # Đo 100 lần
     times = []
     for _ in range(100):
         if device == 'cuda':
