@@ -15,7 +15,7 @@ with torch.no_grad():
 
     # Đo 1000 lần
     times = []
-    for _ in range(1000):
+    for _ in range(100):
         if device == 'cuda':
             torch.cuda.synchronize()
         start = time.time()
