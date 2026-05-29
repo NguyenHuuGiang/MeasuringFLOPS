@@ -2,9 +2,9 @@ from ultralytics import YOLO
 import torch
 import time
 
-model = YOLO("yolo11n.pt").model
 device = 'cuda' if torch.cuda.is_available() else 'cpu'
 dummy = torch.randn(1, 3, 640, 640).to(device)
+model = YOLO("yolo11n.pt").model.to(device)
 
 model.eval()
 with torch.no_grad():
